@@ -1,0 +1,2 @@
+T02,CTDL&GT,Thuong,Mon | 07:50-09:50,50,0,3,T01
+T01,CNPM,Tien,Mon | 14:50-17:20,50,0,3,N/A

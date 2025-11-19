@@ -1,0 +1,3 @@
+admin,adminpass,admin,Nguyen Ngoc Thien,admin@school.edu,2000-01-01,Other,N/A
+luan,123,student,vo nhat luan,vnl@edu.com,2000-01-01,Unknown,052207061432
+thien,123,student,thiencd,thien@edu,2000-01-01,Unknown,02222222
